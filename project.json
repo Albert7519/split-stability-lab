@@ -1,0 +1,12 @@
+{
+  "slug": "model-selection",
+  "title": "Model selection stability",
+  "heading": "Does the winner depend on the split?",
+  "tag": "Machine learning  /  Validation",
+  "deck": "Four models compete on the same 480 synthetic examples. Move the partition seed to see how the rankings change, then inspect the five outer folds that evaluate the selection procedure.",
+  "credit": "Aibo Ge · Independent simulation. All observations and labels are generated locally.",
+  "data": "results.json",
+  "scripts": [
+    "demo/view.js"
+  ]
+}

@@ -1,0 +1,50 @@
+.lab .line {
+  display: grid;
+  grid-template-columns: minmax(132px, 28%) 1fr 62px;
+  gap: 14px;
+  align-items: center;
+  padding: 11px 0;
+  font-size: 0.95rem;
+}
+.lab .line em {
+  font: 0.9rem var(--code);
+  text-align: right;
+}
+.lab .ruler {
+  position: relative;
+  background: repeating-linear-gradient(to right, #2e3d34 0 1px, transparent 1px 25%);
+  height: 26px;
+  display: flex;
+  align-items: center;
+  border-right: 1px solid var(--line);
+}
+.lab .ruler i {
+  background: currentColor;
+  height: 3px;
+  position: relative;
+}
+.lab .ruler i:after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: -4px;
+  right: -5px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.lab .line:nth-child(n + 3) {
+  color: #afc1b6;
+}
+@media (max-width: 550px) {
+  .lab .line {
+    grid-template-columns: 35% 1fr 53px;
+    gap: 9px;
+    font-size: 0.83rem;
+    padding: 7px 0;
+    line-height: 1.25;
+  }
+  .lab .line em {
+    font-size: 0.78rem;
+  }
+}

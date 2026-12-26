@@ -1,0 +1,85 @@
+<section class="experiment-box" aria-labelledby="s1">
+  <div class="topline">
+    <h2 id="s1">Model ranking by split</h2>
+    <span class="stamp" id="context"></span>
+  </div>
+  <div class="surface">
+    <div class="visual">
+      <p class="cap">Inner mean average precision · higher is better</p>
+      <div id="ranking"></div>
+      <p class="small" id="axis"></p>
+    </div>
+    <div class="dash">
+      <div class="wide">
+        <label for="seed">Partition seed <output id="current"></output></label>
+        <input
+          type="range"
+          min="100"
+          max="111"
+          value="100"
+          id="seed"
+          step="1"
+        />
+      </div>
+      <div class="wide">
+        <p class="label">Wins in 12 partitions</p>
+        <p class="small" id="counts"></p>
+      </div>
+      <p class="note wide" id="info"></p>
+    </div>
+  </div>
+  <div class="metrics" aria-live="polite">
+    <div><span>Winning AP</span><strong id="winning"></strong></div>
+    <div><span>Lead over second</span><strong id="lead"></strong></div>
+    <div><span>Outer pooled AP</span><strong id="outer"></strong></div>
+  </div>
+</section>
+<p class="explain" id="caption"></p>
+<div class="notes">
+  <section>
+    <h2>What changes with the seed?</h2>
+    <p>
+      Hold the observations, feature values and model settings fixed. A
+      different partition changes which examples each model sees during
+      training. Close scores can switch places. Counting first-place finishes
+      reveals information a single ranking hides.
+    </p>
+  </section>
+  <section>
+    <h2>Why two different AP values?</h2>
+    <p>
+      The ranking shows average precision (AP) averaged across validation folds
+      during selection. The outer score pools predictions made for held-out
+      individuals across five folds. It estimates how the full selection
+      procedure performs. It stays fixed while you inspect alternative inner
+      splits.
+    </p>
+  </section>
+</div>
+<details>
+  <summary>Inspect the independent synthetic replay</summary>
+  <p>
+    A separate experiment generates 480 observations with missing features. Each
+    outer training set gets a fresh three-fold search over four model families.
+    Median imputation and scaling are fitted inside each training fold. The
+    table shows how the winners change across the five outer folds.
+  </p>
+  <div class="tablebox">
+    <table>
+      <thead>
+        <tr>
+          <th>Fold</th>
+          <th>Selected family</th>
+          <th>Rows</th>
+          <th>AP</th>
+        </tr>
+      </thead>
+      <tbody id="audit"></tbody>
+    </table>
+  </div>
+  <p>
+    These twelve runs reuse the same observations. Their rankings are
+    correlated. Only a fresh sample can tell us how well the selection process
+    transfers to new data.
+  </p>
+</details>
