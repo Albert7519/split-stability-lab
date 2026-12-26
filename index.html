@@ -486,16 +486,16 @@
     <p>
       The ranking shows average precision (AP) averaged across validation folds
       during selection. The outer score pools predictions made for held-out
-      individuals across five folds. It estimates how the full selection
+      observations across five folds. It estimates how the full selection
       procedure performs. It stays fixed while you inspect alternative inner
       splits.
     </p>
   </section>
 </div>
 <details>
-  <summary>Inspect the independent synthetic replay</summary>
+  <summary>Inspect the five outer folds</summary>
   <p>
-    A separate experiment generates 480 observations with missing features. Each
+    The same 480 observations contain missing features. Each
     outer training set gets a fresh three-fold search over four model families.
     Median imputation and scaling are fitted inside each training fold. The
     table shows how the winners change across the five outer folds.
@@ -514,7 +514,7 @@
     </table>
   </div>
   <p>
-    These twelve runs reuse the same observations. Their rankings are
+    The twelve ranking runs reuse the same observations. Their rankings are
     correlated. Only a fresh sample can tell us how well the selection process
     transfers to new data.
   </p>
