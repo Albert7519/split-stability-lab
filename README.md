@@ -4,6 +4,24 @@
 
 Four classifiers compete on 480 simulated observations. Repeating three-fold validation over 12 partitions put the RBF SVM first ten times and Extra Trees first twice. This is a measure of sensitivity on one dataset. The twelve partitions reuse the observations and cannot be treated as independent trials.
 
+## How much do four more partitions buy?
+
+On task 30032 the first partition chose an RBF SVM. Averaging five partitions chose Extra Trees and raised held-out average precision from 0.7281 to 0.8028. Task 30010 went the other way. Moving from a random forest to Extra Trees cost 0.0124 AP. Both examples were picked after looking at the results. The full comparison follows.
+
+For each of **32** new synthetic tasks, a single generator call makes 960 observations. A seeded random permutation reserves 480 for final scoring. All preprocessing stays inside the fitting pipeline. Four fixed classifier configurations compete on the other 480. The first rule chooses by one three-fold mean. The second averages five such means, including the first. The five-fold repetition here refers to five *partitions*, each with three folds.
+
+| Rule | Candidate fits for selection | Mean AP on untouched half |
+| --- | ---: | ---: |
+| Fixed RBF SVM | 0 | 0.80282 |
+| One partition | 12 | 0.80333 |
+| Five partitions | 60 | 0.80859 |
+
+The counts exclude refits and internal probability calibration. Extra partitions change eight decisions, with six gains and two losses. The paired difference is **+0.00526 ± 0.00303** (one standard error across 32 tasks). A rough two-standard-error interval includes zero. The two largest gains contribute over three quarters of the net change. Both are informative when deciding how much evidence this improvement deserves.
+
+The first-place classifier varies somewhere among the five partitions on 18 tasks. That count exceeds the eight changed final decisions because the repeat rule averages scores. It does not take a majority vote. The fixed SVM baseline was informed by the original pilot and receives no tuning on the new held-out halves.
+
+Inspect [all decisions, folds and test scores](paired.json) or [rerun the comparison](paired.py) with `python paired.py`. Seeds 30001–30032 vary the generated problem as well as the observations. This estimates differences across this generator. Results need not transfer to a particular dataset. The [nested evaluation](https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html) below answers a separate question on the original sample.
+
 ## Two complementary checks
 
 1. **Rank sensitivity** holds data and hyperparameters constant. Vary the stratified split from 100 through 111. All candidates in a run see the same folds. The score is the mean of fold average precision (AP).

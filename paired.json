@@ -1,0 +1,1658 @@
+{
+  "summary": {
+    "tasks": 32,
+    "switches": 8,
+    "unstable": 18,
+    "one": 0.8033332087393925,
+    "five": 0.8085939468140233,
+    "svm": 0.8028197208243573,
+    "vs_one": {
+      "mean": 0.005260738074630754,
+      "se": 0.0030342718595625776,
+      "wins": 6,
+      "ties": 24,
+      "losses": 2
+    },
+    "vs_svm": {
+      "mean": 0.005774225989666121,
+      "se": 0.0029957839287986544,
+      "wins": 11,
+      "ties": 16,
+      "losses": 5
+    }
+  },
+  "tasks": [
+    {
+      "seed": 30001,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.7196742787488741,
+          "RBF SVM": 0.7825743850403287,
+          "Extra trees": 0.7658906404711696,
+          "Random forest": 0.7715462387578635
+        },
+        {
+          "Logistic regression": 0.7257000243051444,
+          "RBF SVM": 0.777315559622212,
+          "Extra trees": 0.7679759493119424,
+          "Random forest": 0.7555076815163954
+        },
+        {
+          "Logistic regression": 0.7372956130530057,
+          "RBF SVM": 0.7923705745197721,
+          "Extra trees": 0.7700781207858177,
+          "Random forest": 0.770569677799109
+        },
+        {
+          "Logistic regression": 0.7313820417269835,
+          "RBF SVM": 0.796242723283317,
+          "Extra trees": 0.7701671998164699,
+          "Random forest": 0.7498443536976508
+        },
+        {
+          "Logistic regression": 0.7418844824124758,
+          "RBF SVM": 0.7835871284043345,
+          "Extra trees": 0.7723659699075346,
+          "Random forest": 0.719120523879
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7951843267827979,
+        "RBF SVM": 0.870774834539617,
+        "Extra trees": 0.869599427020324,
+        "Random forest": 0.8571774645984679
+      },
+      "test_positives": 187
+    },
+    {
+      "seed": 30002,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.7045822971848535,
+          "RBF SVM": 0.7657264559493188,
+          "Extra trees": 0.7562163216550654,
+          "Random forest": 0.7347275752482448
+        },
+        {
+          "Logistic regression": 0.7084165118706256,
+          "RBF SVM": 0.7720532189236778,
+          "Extra trees": 0.742621826482622,
+          "Random forest": 0.7297611560592941
+        },
+        {
+          "Logistic regression": 0.712376664540555,
+          "RBF SVM": 0.7584330268716943,
+          "Extra trees": 0.7515022086771653,
+          "Random forest": 0.7471903225284225
+        },
+        {
+          "Logistic regression": 0.7199672677303135,
+          "RBF SVM": 0.7533760554633083,
+          "Extra trees": 0.7724877714089816,
+          "Random forest": 0.7275533011820192
+        },
+        {
+          "Logistic regression": 0.6865211536775173,
+          "RBF SVM": 0.7231626441863588,
+          "Extra trees": 0.7388245057276256,
+          "Random forest": 0.7210415455373527
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6625375922374233,
+        "RBF SVM": 0.7879557204598365,
+        "Extra trees": 0.7547720231033145,
+        "Random forest": 0.730382785500761
+      },
+      "test_positives": 159
+    },
+    {
+      "seed": 30003,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6592294422885169,
+          "RBF SVM": 0.8234000871205049,
+          "Extra trees": 0.7989660838831293,
+          "Random forest": 0.7775501625869482
+        },
+        {
+          "Logistic regression": 0.6405072556103489,
+          "RBF SVM": 0.8133090230389945,
+          "Extra trees": 0.800763719906878,
+          "Random forest": 0.7654246529571695
+        },
+        {
+          "Logistic regression": 0.675611047003752,
+          "RBF SVM": 0.8312900634317563,
+          "Extra trees": 0.8158496380820486,
+          "Random forest": 0.7923887443460881
+        },
+        {
+          "Logistic regression": 0.6525601980322132,
+          "RBF SVM": 0.8230876056389994,
+          "Extra trees": 0.8188249484212017,
+          "Random forest": 0.8000774705857313
+        },
+        {
+          "Logistic regression": 0.6286192663010838,
+          "RBF SVM": 0.8181291518843216,
+          "Extra trees": 0.7979590806387119,
+          "Random forest": 0.7935075302033511
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.5727046351022687,
+        "RBF SVM": 0.7803394424796358,
+        "Extra trees": 0.7466504960176003,
+        "Random forest": 0.7346964356841026
+      },
+      "test_positives": 172
+    },
+    {
+      "seed": 30004,
+      "first": "Random forest",
+      "repeated": "Extra trees",
+      "winners": [
+        "Random forest",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.580317469474228,
+          "RBF SVM": 0.758572111903927,
+          "Extra trees": 0.7671834124849658,
+          "Random forest": 0.7769477245453028
+        },
+        {
+          "Logistic regression": 0.6087945809393269,
+          "RBF SVM": 0.7774764881211206,
+          "Extra trees": 0.7915743048662902,
+          "Random forest": 0.7854318851577536
+        },
+        {
+          "Logistic regression": 0.6011159834013465,
+          "RBF SVM": 0.7666777107361242,
+          "Extra trees": 0.7700304562405194,
+          "Random forest": 0.7617442083551351
+        },
+        {
+          "Logistic regression": 0.5940173036158504,
+          "RBF SVM": 0.7523164881725348,
+          "Extra trees": 0.7528945574647139,
+          "Random forest": 0.7437773920588396
+        },
+        {
+          "Logistic regression": 0.5727637047590334,
+          "RBF SVM": 0.7585299797511662,
+          "Extra trees": 0.7689940822423834,
+          "Random forest": 0.7472670152609178
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6423442535236046,
+        "RBF SVM": 0.7356429995763589,
+        "Extra trees": 0.7665718982904286,
+        "Random forest": 0.7754139084073226
+      },
+      "test_positives": 179
+    },
+    {
+      "seed": 30005,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "Extra trees",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.8167792455653684,
+          "RBF SVM": 0.8455949645593303,
+          "Extra trees": 0.8440246589810853,
+          "Random forest": 0.835764043412983
+        },
+        {
+          "Logistic regression": 0.7936675459846049,
+          "RBF SVM": 0.8606060733087085,
+          "Extra trees": 0.8569074010598188,
+          "Random forest": 0.831434582853866
+        },
+        {
+          "Logistic regression": 0.8103976718521393,
+          "RBF SVM": 0.8638026067491226,
+          "Extra trees": 0.8403508601158096,
+          "Random forest": 0.8431370147190735
+        },
+        {
+          "Logistic regression": 0.8047236053660383,
+          "RBF SVM": 0.8354043745979204,
+          "Extra trees": 0.8469021432505274,
+          "Random forest": 0.8468275913565361
+        },
+        {
+          "Logistic regression": 0.8182404874741972,
+          "RBF SVM": 0.8626489234399791,
+          "Extra trees": 0.8369443785533929,
+          "Random forest": 0.8249757336518687
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7773231232015946,
+        "RBF SVM": 0.8380790277074299,
+        "Extra trees": 0.8453082927477077,
+        "Random forest": 0.8396497944058844
+      },
+      "test_positives": 170
+    },
+    {
+      "seed": 30006,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.559219531740208,
+          "RBF SVM": 0.6568865146940374,
+          "Extra trees": 0.653146450150233,
+          "Random forest": 0.6446884259389556
+        },
+        {
+          "Logistic regression": 0.5327330330874714,
+          "RBF SVM": 0.6757797937049231,
+          "Extra trees": 0.6681083900470665,
+          "Random forest": 0.6544404680256105
+        },
+        {
+          "Logistic regression": 0.49694559429492385,
+          "RBF SVM": 0.6607234489700451,
+          "Extra trees": 0.6193654003096866,
+          "Random forest": 0.593627945174208
+        },
+        {
+          "Logistic regression": 0.5448279240433357,
+          "RBF SVM": 0.7118645368221154,
+          "Extra trees": 0.709029001008657,
+          "Random forest": 0.6495535171275373
+        },
+        {
+          "Logistic regression": 0.5339159987547596,
+          "RBF SVM": 0.675023925430537,
+          "Extra trees": 0.6637812951275543,
+          "Random forest": 0.6120792102354896
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.4816050388030556,
+        "RBF SVM": 0.7104708995743583,
+        "Extra trees": 0.664223565085131,
+        "Random forest": 0.65045630216251
+      },
+      "test_positives": 180
+    },
+    {
+      "seed": 30007,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6770704516712414,
+          "RBF SVM": 0.7997060591740679,
+          "Extra trees": 0.8390893871947478,
+          "Random forest": 0.8027922166745118
+        },
+        {
+          "Logistic regression": 0.6622631185758101,
+          "RBF SVM": 0.8145501269445568,
+          "Extra trees": 0.8312108324038037,
+          "Random forest": 0.8129693516141243
+        },
+        {
+          "Logistic regression": 0.6705804682719347,
+          "RBF SVM": 0.8161345919224758,
+          "Extra trees": 0.8477821332919179,
+          "Random forest": 0.8280276244791495
+        },
+        {
+          "Logistic regression": 0.6746963860498835,
+          "RBF SVM": 0.8307108143597643,
+          "Extra trees": 0.8594673826884521,
+          "Random forest": 0.8294984039129375
+        },
+        {
+          "Logistic regression": 0.6393718964195513,
+          "RBF SVM": 0.7955831620396108,
+          "Extra trees": 0.83461592712009,
+          "Random forest": 0.806255360077467
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6451534062505712,
+        "RBF SVM": 0.8382727345265562,
+        "Extra trees": 0.8327119798279519,
+        "Random forest": 0.8279360973435311
+      },
+      "test_positives": 181
+    },
+    {
+      "seed": 30008,
+      "first": "Extra trees",
+      "repeated": "RBF SVM",
+      "winners": [
+        "Extra trees",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.5806328706341028,
+          "RBF SVM": 0.7516246585744125,
+          "Extra trees": 0.75351389375302,
+          "Random forest": 0.7499529064578688
+        },
+        {
+          "Logistic regression": 0.5818249749945102,
+          "RBF SVM": 0.737039745350797,
+          "Extra trees": 0.7324601706284568,
+          "Random forest": 0.7239102457240666
+        },
+        {
+          "Logistic regression": 0.5843476204800112,
+          "RBF SVM": 0.7434284385805531,
+          "Extra trees": 0.7092122276725007,
+          "Random forest": 0.6927943122163344
+        },
+        {
+          "Logistic regression": 0.5991814244884375,
+          "RBF SVM": 0.7545310600469307,
+          "Extra trees": 0.7322372453247628,
+          "Random forest": 0.709616320395838
+        },
+        {
+          "Logistic regression": 0.5896638279207795,
+          "RBF SVM": 0.7710033557171948,
+          "Extra trees": 0.7104446004376207,
+          "Random forest": 0.7242438692421501
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6910576985830595,
+        "RBF SVM": 0.8392802721145071,
+        "Extra trees": 0.785267184439858,
+        "Random forest": 0.7880327397095568
+      },
+      "test_positives": 181
+    },
+    {
+      "seed": 30009,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6290231209521419,
+          "RBF SVM": 0.7744663726626579,
+          "Extra trees": 0.7713575181864583,
+          "Random forest": 0.729680450409905
+        },
+        {
+          "Logistic regression": 0.5966329305994097,
+          "RBF SVM": 0.7146321112643182,
+          "Extra trees": 0.695407302882638,
+          "Random forest": 0.680707147307351
+        },
+        {
+          "Logistic regression": 0.6104278910693967,
+          "RBF SVM": 0.7118782594726794,
+          "Extra trees": 0.7033045639377978,
+          "Random forest": 0.6979951792211656
+        },
+        {
+          "Logistic regression": 0.6287001371455373,
+          "RBF SVM": 0.7542918017796775,
+          "Extra trees": 0.7189886310340549,
+          "Random forest": 0.710545633523039
+        },
+        {
+          "Logistic regression": 0.6138317529816457,
+          "RBF SVM": 0.7449746707577337,
+          "Extra trees": 0.7273565315737502,
+          "Random forest": 0.7291823664872829
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6245122273920451,
+        "RBF SVM": 0.7222053216672939,
+        "Extra trees": 0.7548265020564637,
+        "Random forest": 0.707206254866632
+      },
+      "test_positives": 164
+    },
+    {
+      "seed": 30010,
+      "first": "Random forest",
+      "repeated": "Extra trees",
+      "winners": [
+        "Random forest",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.7945726676287065,
+          "RBF SVM": 0.823599053445582,
+          "Extra trees": 0.8470814498037335,
+          "Random forest": 0.8593267399823854
+        },
+        {
+          "Logistic regression": 0.8024678322786455,
+          "RBF SVM": 0.8501226748816606,
+          "Extra trees": 0.8653824271123223,
+          "Random forest": 0.8636414491935147
+        },
+        {
+          "Logistic regression": 0.7983544446213483,
+          "RBF SVM": 0.8284014086122751,
+          "Extra trees": 0.8434139830804464,
+          "Random forest": 0.8408594992991422
+        },
+        {
+          "Logistic regression": 0.81780156885993,
+          "RBF SVM": 0.8577647362874353,
+          "Extra trees": 0.8592866686716173,
+          "Random forest": 0.8500056666595815
+        },
+        {
+          "Logistic regression": 0.799178110242072,
+          "RBF SVM": 0.8516323208383736,
+          "Extra trees": 0.8556841788623822,
+          "Random forest": 0.8385774084724669
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.8007020888802292,
+        "RBF SVM": 0.8629068957719706,
+        "Extra trees": 0.8503683289116041,
+        "Random forest": 0.8627673732146766
+      },
+      "test_positives": 178
+    },
+    {
+      "seed": 30011,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6110206979603064,
+          "RBF SVM": 0.7775694579440756,
+          "Extra trees": 0.7964447334418322,
+          "Random forest": 0.758688310633899
+        },
+        {
+          "Logistic regression": 0.6404628839515832,
+          "RBF SVM": 0.7458567882004177,
+          "Extra trees": 0.7597110393193466,
+          "Random forest": 0.7162892310624697
+        },
+        {
+          "Logistic regression": 0.6420619141791797,
+          "RBF SVM": 0.7685077209023649,
+          "Extra trees": 0.7854721400477932,
+          "Random forest": 0.718373085399641
+        },
+        {
+          "Logistic regression": 0.6092554067905874,
+          "RBF SVM": 0.7526534467497017,
+          "Extra trees": 0.7657852073931029,
+          "Random forest": 0.7439388448145857
+        },
+        {
+          "Logistic regression": 0.6148023028978654,
+          "RBF SVM": 0.7651573236300578,
+          "Extra trees": 0.746392093203287,
+          "Random forest": 0.7333518423960746
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.5761845783153017,
+        "RBF SVM": 0.7675982892704862,
+        "Extra trees": 0.7407880417329952,
+        "Random forest": 0.7288523665298976
+      },
+      "test_positives": 169
+    },
+    {
+      "seed": 30012,
+      "first": "Random forest",
+      "repeated": "Extra trees",
+      "winners": [
+        "Random forest",
+        "Extra trees",
+        "RBF SVM",
+        "Random forest",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.65051710499967,
+          "RBF SVM": 0.8084196287081253,
+          "Extra trees": 0.7995476737949447,
+          "Random forest": 0.8133463122562556
+        },
+        {
+          "Logistic regression": 0.658451088115104,
+          "RBF SVM": 0.782198817326318,
+          "Extra trees": 0.8018099428776853,
+          "Random forest": 0.7797744046447321
+        },
+        {
+          "Logistic regression": 0.6534900046372112,
+          "RBF SVM": 0.8066589287226046,
+          "Extra trees": 0.7878886345102317,
+          "Random forest": 0.7905588769664039
+        },
+        {
+          "Logistic regression": 0.6660306132299244,
+          "RBF SVM": 0.7689354154678892,
+          "Extra trees": 0.8032747547292317,
+          "Random forest": 0.808027006701591
+        },
+        {
+          "Logistic regression": 0.6565354609610009,
+          "RBF SVM": 0.8205770465223138,
+          "Extra trees": 0.8110791583919493,
+          "Random forest": 0.7853262952825953
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6418173922995285,
+        "RBF SVM": 0.8129086910411295,
+        "Extra trees": 0.8282165444889206,
+        "Random forest": 0.8063560111582257
+      },
+      "test_positives": 173
+    },
+    {
+      "seed": 30013,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "RBF SVM",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6133802636837308,
+          "RBF SVM": 0.7650129080518341,
+          "Extra trees": 0.7756160168508043,
+          "Random forest": 0.7350008398732865
+        },
+        {
+          "Logistic regression": 0.6180853902373726,
+          "RBF SVM": 0.7745029650746967,
+          "Extra trees": 0.7688331623467276,
+          "Random forest": 0.7497321878198006
+        },
+        {
+          "Logistic regression": 0.6230818331442595,
+          "RBF SVM": 0.7647984252535004,
+          "Extra trees": 0.7684133697799315,
+          "Random forest": 0.7201858320303282
+        },
+        {
+          "Logistic regression": 0.5899396411803864,
+          "RBF SVM": 0.76191166030798,
+          "Extra trees": 0.7687864976754373,
+          "Random forest": 0.7135226003503905
+        },
+        {
+          "Logistic regression": 0.6109940381517286,
+          "RBF SVM": 0.759408096442255,
+          "Extra trees": 0.7649913866989303,
+          "Random forest": 0.71977908262921
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7531891446338185,
+        "RBF SVM": 0.8003668271663831,
+        "Extra trees": 0.8052073332330056,
+        "Random forest": 0.8057025656967305
+      },
+      "test_positives": 181
+    },
+    {
+      "seed": 30014,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.662271004182864,
+          "RBF SVM": 0.6835482962902159,
+          "Extra trees": 0.7445599163706801,
+          "Random forest": 0.6948762014549303
+        },
+        {
+          "Logistic regression": 0.6634113045934263,
+          "RBF SVM": 0.691640055180129,
+          "Extra trees": 0.7844905926997007,
+          "Random forest": 0.7073859502681268
+        },
+        {
+          "Logistic regression": 0.66759241709073,
+          "RBF SVM": 0.6914362425409188,
+          "Extra trees": 0.7607647691962617,
+          "Random forest": 0.691891564009499
+        },
+        {
+          "Logistic regression": 0.6172411221908664,
+          "RBF SVM": 0.6896025821816413,
+          "Extra trees": 0.7366526923255803,
+          "Random forest": 0.7153917899866764
+        },
+        {
+          "Logistic regression": 0.6278817987637363,
+          "RBF SVM": 0.6845254023085733,
+          "Extra trees": 0.7406850353885092,
+          "Random forest": 0.7356798225310959
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6748760464191099,
+        "RBF SVM": 0.7928177211979344,
+        "Extra trees": 0.7901482576586347,
+        "Random forest": 0.7675028655046169
+      },
+      "test_positives": 172
+    },
+    {
+      "seed": 30015,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.5824219095327615,
+          "RBF SVM": 0.7922617785725814,
+          "Extra trees": 0.7581641211362343,
+          "Random forest": 0.7416217937661121
+        },
+        {
+          "Logistic regression": 0.5673537739155528,
+          "RBF SVM": 0.7740987612746455,
+          "Extra trees": 0.7439960337524806,
+          "Random forest": 0.7330414185714765
+        },
+        {
+          "Logistic regression": 0.5862423817210572,
+          "RBF SVM": 0.810994121787553,
+          "Extra trees": 0.7608385785129901,
+          "Random forest": 0.7237048933829621
+        },
+        {
+          "Logistic regression": 0.5893702952324479,
+          "RBF SVM": 0.7799596973228863,
+          "Extra trees": 0.7531460548117547,
+          "Random forest": 0.7164153485467697
+        },
+        {
+          "Logistic regression": 0.5716619830933429,
+          "RBF SVM": 0.779365599744799,
+          "Extra trees": 0.7585346982937112,
+          "Random forest": 0.7331376416705488
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6397068157949829,
+        "RBF SVM": 0.7866147712448853,
+        "Extra trees": 0.7730139512912504,
+        "Random forest": 0.7450640755731835
+      },
+      "test_positives": 180
+    },
+    {
+      "seed": 30016,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.679728339435039,
+          "RBF SVM": 0.8466379486603115,
+          "Extra trees": 0.8382518551080963,
+          "Random forest": 0.8080900301159878
+        },
+        {
+          "Logistic regression": 0.6840988352114993,
+          "RBF SVM": 0.8424175078305826,
+          "Extra trees": 0.8170709526489982,
+          "Random forest": 0.7850971231098626
+        },
+        {
+          "Logistic regression": 0.7061911312379557,
+          "RBF SVM": 0.8474748780127727,
+          "Extra trees": 0.8117103301567976,
+          "Random forest": 0.8182815877622757
+        },
+        {
+          "Logistic regression": 0.6715159600366422,
+          "RBF SVM": 0.8307676476633571,
+          "Extra trees": 0.8189744835572931,
+          "Random forest": 0.8159211026525487
+        },
+        {
+          "Logistic regression": 0.7097560129912063,
+          "RBF SVM": 0.8550365121488953,
+          "Extra trees": 0.8375942553557653,
+          "Random forest": 0.8040459472930479
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.736750174691797,
+        "RBF SVM": 0.9099643596373969,
+        "Extra trees": 0.8814721775778325,
+        "Random forest": 0.8783664175400293
+      },
+      "test_positives": 181
+    },
+    {
+      "seed": 30017,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Random forest",
+        "Extra trees",
+        "Random forest",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6115804619821551,
+          "RBF SVM": 0.7617296064641433,
+          "Extra trees": 0.8207290742294854,
+          "Random forest": 0.8200962869066087
+        },
+        {
+          "Logistic regression": 0.6113725575981187,
+          "RBF SVM": 0.7228576928004555,
+          "Extra trees": 0.792649055980562,
+          "Random forest": 0.8145681781035298
+        },
+        {
+          "Logistic regression": 0.6220693741242506,
+          "RBF SVM": 0.7482412563438839,
+          "Extra trees": 0.8156937130038702,
+          "Random forest": 0.7857273045523486
+        },
+        {
+          "Logistic regression": 0.6261477802567855,
+          "RBF SVM": 0.7703022388965737,
+          "Extra trees": 0.8231375313930357,
+          "Random forest": 0.833969993500371
+        },
+        {
+          "Logistic regression": 0.6216556829531461,
+          "RBF SVM": 0.7513288642325486,
+          "Extra trees": 0.8226784954896442,
+          "Random forest": 0.8121406860572019
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6143392130753729,
+        "RBF SVM": 0.8252383869903386,
+        "Extra trees": 0.8389360631357048,
+        "Random forest": 0.8301775052008301
+      },
+      "test_positives": 188
+    },
+    {
+      "seed": 30018,
+      "first": "RBF SVM",
+      "repeated": "Extra trees",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.7813690574437269,
+          "RBF SVM": 0.8669582443735245,
+          "Extra trees": 0.8636914595605077,
+          "Random forest": 0.8389244553369974
+        },
+        {
+          "Logistic regression": 0.7733976050661177,
+          "RBF SVM": 0.8649465205720618,
+          "Extra trees": 0.8489418972192478,
+          "Random forest": 0.8531381046642279
+        },
+        {
+          "Logistic regression": 0.7557571892625958,
+          "RBF SVM": 0.8334264754790718,
+          "Extra trees": 0.8498548121660914,
+          "Random forest": 0.8380404327787039
+        },
+        {
+          "Logistic regression": 0.7793544254236044,
+          "RBF SVM": 0.873199486780345,
+          "Extra trees": 0.8748880419362856,
+          "Random forest": 0.856341933146207
+        },
+        {
+          "Logistic regression": 0.7942686027464534,
+          "RBF SVM": 0.8546248069279985,
+          "Extra trees": 0.8692302039472332,
+          "Random forest": 0.8650044800400631
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.643919270532697,
+        "RBF SVM": 0.7764090569091886,
+        "Extra trees": 0.8037007262949979,
+        "Random forest": 0.7844489328831735
+      },
+      "test_positives": 160
+    },
+    {
+      "seed": 30019,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6863066413404676,
+          "RBF SVM": 0.8219365446290995,
+          "Extra trees": 0.7909109523095662,
+          "Random forest": 0.7833509403237703
+        },
+        {
+          "Logistic regression": 0.7040303200505983,
+          "RBF SVM": 0.8135196279613227,
+          "Extra trees": 0.7877159635979818,
+          "Random forest": 0.7609587823274975
+        },
+        {
+          "Logistic regression": 0.6926806140397094,
+          "RBF SVM": 0.8379762041278944,
+          "Extra trees": 0.7999788250541457,
+          "Random forest": 0.8006020630196344
+        },
+        {
+          "Logistic regression": 0.6836730960067895,
+          "RBF SVM": 0.8092841024796549,
+          "Extra trees": 0.7854628061472914,
+          "Random forest": 0.7495314646886051
+        },
+        {
+          "Logistic regression": 0.6774232880629022,
+          "RBF SVM": 0.7659281982541234,
+          "Extra trees": 0.781309415551652,
+          "Random forest": 0.7505652372929571
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7222717853069119,
+        "RBF SVM": 0.8498466610557547,
+        "Extra trees": 0.8058677696905955,
+        "Random forest": 0.7728272486153345
+      },
+      "test_positives": 171
+    },
+    {
+      "seed": 30020,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.4925139290281319,
+          "RBF SVM": 0.7248411880221578,
+          "Extra trees": 0.7458806579165582,
+          "Random forest": 0.7120638437079774
+        },
+        {
+          "Logistic regression": 0.5152271024617708,
+          "RBF SVM": 0.7515786446138065,
+          "Extra trees": 0.7577889469389865,
+          "Random forest": 0.7279855742829503
+        },
+        {
+          "Logistic regression": 0.5030243088154304,
+          "RBF SVM": 0.734565857538103,
+          "Extra trees": 0.7364163108240819,
+          "Random forest": 0.7027530379066542
+        },
+        {
+          "Logistic regression": 0.47048281954574894,
+          "RBF SVM": 0.6595473240529349,
+          "Extra trees": 0.6791733877383977,
+          "Random forest": 0.6598419996123552
+        },
+        {
+          "Logistic regression": 0.49667493442866445,
+          "RBF SVM": 0.7079947514902675,
+          "Extra trees": 0.7202965600718733,
+          "Random forest": 0.7027243664850366
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.578346366477764,
+        "RBF SVM": 0.722304218951006,
+        "Extra trees": 0.7390703287065545,
+        "Random forest": 0.7436341674178654
+      },
+      "test_positives": 178
+    },
+    {
+      "seed": 30021,
+      "first": "Extra trees",
+      "repeated": "Random forest",
+      "winners": [
+        "Extra trees",
+        "Random forest",
+        "Extra trees",
+        "RBF SVM",
+        "Random forest"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.8439194738225874,
+          "RBF SVM": 0.8591142242021691,
+          "Extra trees": 0.8629925852336743,
+          "Random forest": 0.8535451667572609
+        },
+        {
+          "Logistic regression": 0.8421726874138992,
+          "RBF SVM": 0.8449236408168807,
+          "Extra trees": 0.8561549703078319,
+          "Random forest": 0.8587811753051261
+        },
+        {
+          "Logistic regression": 0.8360221840204863,
+          "RBF SVM": 0.8372021063227294,
+          "Extra trees": 0.8546758788433584,
+          "Random forest": 0.8486879406019815
+        },
+        {
+          "Logistic regression": 0.8497278472364996,
+          "RBF SVM": 0.8668494667745383,
+          "Extra trees": 0.8563033951894014,
+          "Random forest": 0.8505044449666617
+        },
+        {
+          "Logistic regression": 0.8557891425070044,
+          "RBF SVM": 0.828251605610188,
+          "Extra trees": 0.8365291801876382,
+          "Random forest": 0.8582185258694733
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7904314833044681,
+        "RBF SVM": 0.799819381785493,
+        "Extra trees": 0.819991033200339,
+        "Random forest": 0.8257198457434014
+      },
+      "test_positives": 163
+    },
+    {
+      "seed": 30022,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.8707633022027363,
+          "RBF SVM": 0.9087017326049183,
+          "Extra trees": 0.9002451101278292,
+          "Random forest": 0.8922132069334374
+        },
+        {
+          "Logistic regression": 0.853951772728577,
+          "RBF SVM": 0.9122353913530289,
+          "Extra trees": 0.8854788820156566,
+          "Random forest": 0.9041057861511432
+        },
+        {
+          "Logistic regression": 0.8656866200705897,
+          "RBF SVM": 0.9132832711249317,
+          "Extra trees": 0.895859696421104,
+          "Random forest": 0.8911108435053928
+        },
+        {
+          "Logistic regression": 0.8702222952995916,
+          "RBF SVM": 0.9196815074156847,
+          "Extra trees": 0.8877439615530501,
+          "Random forest": 0.8735997505059521
+        },
+        {
+          "Logistic regression": 0.8673766705438846,
+          "RBF SVM": 0.911595890312005,
+          "Extra trees": 0.8955679755137952,
+          "Random forest": 0.8959962348980902
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6987049985670712,
+        "RBF SVM": 0.7904247927689959,
+        "Extra trees": 0.7954545589395197,
+        "Random forest": 0.7912442962140384
+      },
+      "test_positives": 156
+    },
+    {
+      "seed": 30023,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.8395736183055895,
+          "RBF SVM": 0.8616544663982282,
+          "Extra trees": 0.8362775851736602,
+          "Random forest": 0.8108646829699063
+        },
+        {
+          "Logistic regression": 0.8207261036854431,
+          "RBF SVM": 0.8565356414261739,
+          "Extra trees": 0.8348231744361113,
+          "Random forest": 0.8209205922639505
+        },
+        {
+          "Logistic regression": 0.8343252394549056,
+          "RBF SVM": 0.846987423097611,
+          "Extra trees": 0.8469812019446881,
+          "Random forest": 0.8423781858093724
+        },
+        {
+          "Logistic regression": 0.8353847331523648,
+          "RBF SVM": 0.8651812540424308,
+          "Extra trees": 0.8557666900086612,
+          "Random forest": 0.83509129244959
+        },
+        {
+          "Logistic regression": 0.8323830144545584,
+          "RBF SVM": 0.8592631299396226,
+          "Extra trees": 0.8566619064288639,
+          "Random forest": 0.8418656506681899
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.817566067422805,
+        "RBF SVM": 0.8681060777632837,
+        "Extra trees": 0.8549151084076326,
+        "Random forest": 0.84259840273022
+      },
+      "test_positives": 176
+    },
+    {
+      "seed": 30024,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.7586239793863733,
+          "RBF SVM": 0.8150500549907761,
+          "Extra trees": 0.8585755592785597,
+          "Random forest": 0.8340897149020936
+        },
+        {
+          "Logistic regression": 0.7564482733646756,
+          "RBF SVM": 0.8548275756421438,
+          "Extra trees": 0.8650568508206494,
+          "Random forest": 0.8458681105098854
+        },
+        {
+          "Logistic regression": 0.7627990550714392,
+          "RBF SVM": 0.8420969158988093,
+          "Extra trees": 0.8674160690451692,
+          "Random forest": 0.8405562311092544
+        },
+        {
+          "Logistic regression": 0.7607095697810552,
+          "RBF SVM": 0.8436770013375671,
+          "Extra trees": 0.8695567398995934,
+          "Random forest": 0.8354241885840198
+        },
+        {
+          "Logistic regression": 0.7643760566187474,
+          "RBF SVM": 0.8428224387217057,
+          "Extra trees": 0.8672594526544515,
+          "Random forest": 0.8415807430492871
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7628900488090133,
+        "RBF SVM": 0.8189222813996961,
+        "Extra trees": 0.8222969276685527,
+        "Random forest": 0.832379293739494
+      },
+      "test_positives": 164
+    },
+    {
+      "seed": 30025,
+      "first": "Random forest",
+      "repeated": "Random forest",
+      "winners": [
+        "Random forest",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "Random forest"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.8455005762122499,
+          "RBF SVM": 0.865522667305637,
+          "Extra trees": 0.8673444803220621,
+          "Random forest": 0.8690200669761413
+        },
+        {
+          "Logistic regression": 0.8490467063284646,
+          "RBF SVM": 0.8651095062119668,
+          "Extra trees": 0.8637829454265651,
+          "Random forest": 0.8610553933261461
+        },
+        {
+          "Logistic regression": 0.8524378797712232,
+          "RBF SVM": 0.8733283443938302,
+          "Extra trees": 0.872764735009662,
+          "Random forest": 0.8698456652257877
+        },
+        {
+          "Logistic regression": 0.85808252550749,
+          "RBF SVM": 0.8718458213029536,
+          "Extra trees": 0.866590516002097,
+          "Random forest": 0.8691840898794374
+        },
+        {
+          "Logistic regression": 0.8450658931344993,
+          "RBF SVM": 0.8647627901236233,
+          "Extra trees": 0.8608718348896733,
+          "Random forest": 0.8719714184430583
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.8504023329748039,
+        "RBF SVM": 0.8845203539185299,
+        "Extra trees": 0.8827289506351785,
+        "Random forest": 0.8788875390246398
+      },
+      "test_positives": 176
+    },
+    {
+      "seed": 30026,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6316387975867314,
+          "RBF SVM": 0.7461385896226022,
+          "Extra trees": 0.763863854162102,
+          "Random forest": 0.730241859801763
+        },
+        {
+          "Logistic regression": 0.6533701931665539,
+          "RBF SVM": 0.751268149133813,
+          "Extra trees": 0.7641761317795437,
+          "Random forest": 0.7269954415882776
+        },
+        {
+          "Logistic regression": 0.6258109410178657,
+          "RBF SVM": 0.7733930804147425,
+          "Extra trees": 0.7762062946033902,
+          "Random forest": 0.7490749239752518
+        },
+        {
+          "Logistic regression": 0.6415485127830004,
+          "RBF SVM": 0.7456036820048487,
+          "Extra trees": 0.7579063006447669,
+          "Random forest": 0.7456240203005571
+        },
+        {
+          "Logistic regression": 0.6480464221930876,
+          "RBF SVM": 0.7481727628182021,
+          "Extra trees": 0.7596188521014313,
+          "Random forest": 0.7389946231821364
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6998343031109334,
+        "RBF SVM": 0.7927409027962793,
+        "Extra trees": 0.8083980965625055,
+        "Random forest": 0.7912679181507639
+      },
+      "test_positives": 176
+    },
+    {
+      "seed": 30027,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.8090021687302037,
+          "RBF SVM": 0.8525761450246455,
+          "Extra trees": 0.8482029511334211,
+          "Random forest": 0.834154770413302
+        },
+        {
+          "Logistic regression": 0.8235428336025584,
+          "RBF SVM": 0.8457291751032076,
+          "Extra trees": 0.831410107339183,
+          "Random forest": 0.8250874078963403
+        },
+        {
+          "Logistic regression": 0.7939276215863691,
+          "RBF SVM": 0.8453872925243854,
+          "Extra trees": 0.8241798690488578,
+          "Random forest": 0.8166749424278912
+        },
+        {
+          "Logistic regression": 0.8233910390653195,
+          "RBF SVM": 0.8479271477246156,
+          "Extra trees": 0.8200245105427167,
+          "Random forest": 0.8285867609855803
+        },
+        {
+          "Logistic regression": 0.8229852760961137,
+          "RBF SVM": 0.8267500662293541,
+          "Extra trees": 0.8488445551873335,
+          "Random forest": 0.818452110706473
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7820166997718416,
+        "RBF SVM": 0.8174597872154242,
+        "Extra trees": 0.8367750339623025,
+        "Random forest": 0.7983785938216319
+      },
+      "test_positives": 183
+    },
+    {
+      "seed": 30028,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6456935911707734,
+          "RBF SVM": 0.7599805602293085,
+          "Extra trees": 0.7278764391310446,
+          "Random forest": 0.6977880328214114
+        },
+        {
+          "Logistic regression": 0.6412723182238004,
+          "RBF SVM": 0.7758038986510956,
+          "Extra trees": 0.7365211306951539,
+          "Random forest": 0.688206202914874
+        },
+        {
+          "Logistic regression": 0.6664863326975924,
+          "RBF SVM": 0.7544950159624032,
+          "Extra trees": 0.7342038106003047,
+          "Random forest": 0.723028374821061
+        },
+        {
+          "Logistic regression": 0.6529967239142985,
+          "RBF SVM": 0.7606083559793005,
+          "Extra trees": 0.7312040089357087,
+          "Random forest": 0.7060311861605207
+        },
+        {
+          "Logistic regression": 0.6421078945875892,
+          "RBF SVM": 0.7662590201215281,
+          "Extra trees": 0.7528742999059003,
+          "Random forest": 0.7254889324115608
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7436621556693908,
+        "RBF SVM": 0.8086256340469262,
+        "Extra trees": 0.817111718485018,
+        "Random forest": 0.8000506463200503
+      },
+      "test_positives": 179
+    },
+    {
+      "seed": 30029,
+      "first": "RBF SVM",
+      "repeated": "RBF SVM",
+      "winners": [
+        "RBF SVM",
+        "RBF SVM",
+        "Extra trees",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.7422472985390707,
+          "RBF SVM": 0.8028758000643087,
+          "Extra trees": 0.7887695525786805,
+          "Random forest": 0.8001626575446714
+        },
+        {
+          "Logistic regression": 0.7494601530548454,
+          "RBF SVM": 0.8142189828117995,
+          "Extra trees": 0.8034461178123694,
+          "Random forest": 0.8030749008054001
+        },
+        {
+          "Logistic regression": 0.7391511340021171,
+          "RBF SVM": 0.8004874090951222,
+          "Extra trees": 0.8185693536015742,
+          "Random forest": 0.8100263848101633
+        },
+        {
+          "Logistic regression": 0.7540934356948631,
+          "RBF SVM": 0.8070685057505372,
+          "Extra trees": 0.7950628845955894,
+          "Random forest": 0.7795613383988834
+        },
+        {
+          "Logistic regression": 0.76850910371101,
+          "RBF SVM": 0.818518535635049,
+          "Extra trees": 0.8102395546874824,
+          "Random forest": 0.8060828983887701
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6479551916859372,
+        "RBF SVM": 0.7744301237426225,
+        "Extra trees": 0.7891016420105332,
+        "Random forest": 0.7702528647396302
+      },
+      "test_positives": 164
+    },
+    {
+      "seed": 30030,
+      "first": "Extra trees",
+      "repeated": "Extra trees",
+      "winners": [
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "RBF SVM",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.6875698247578615,
+          "RBF SVM": 0.7909022019119748,
+          "Extra trees": 0.8041503235652437,
+          "Random forest": 0.7729303936811031
+        },
+        {
+          "Logistic regression": 0.6715303691241377,
+          "RBF SVM": 0.7826101166857843,
+          "Extra trees": 0.7885786109432495,
+          "Random forest": 0.7568564096963445
+        },
+        {
+          "Logistic regression": 0.6935602529988852,
+          "RBF SVM": 0.7959514115374483,
+          "Extra trees": 0.8009882184786145,
+          "Random forest": 0.757961903353249
+        },
+        {
+          "Logistic regression": 0.6603585544899273,
+          "RBF SVM": 0.801000635897735,
+          "Extra trees": 0.7943217119708909,
+          "Random forest": 0.7557576595238066
+        },
+        {
+          "Logistic regression": 0.6924509637719186,
+          "RBF SVM": 0.8122124470388717,
+          "Extra trees": 0.808134882188187,
+          "Random forest": 0.783942672895552
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.7744006662697138,
+        "RBF SVM": 0.8144055329170721,
+        "Extra trees": 0.8239427522307239,
+        "Random forest": 0.8162419474412055
+      },
+      "test_positives": 190
+    },
+    {
+      "seed": 30031,
+      "first": "Extra trees",
+      "repeated": "RBF SVM",
+      "winners": [
+        "Extra trees",
+        "RBF SVM",
+        "Extra trees",
+        "Extra trees",
+        "RBF SVM"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.4768175544339363,
+          "RBF SVM": 0.62523238325477,
+          "Extra trees": 0.6304292559454571,
+          "Random forest": 0.6108910490103399
+        },
+        {
+          "Logistic regression": 0.5479321297774937,
+          "RBF SVM": 0.6640757021108353,
+          "Extra trees": 0.6390159236975474,
+          "Random forest": 0.6132484498835985
+        },
+        {
+          "Logistic regression": 0.5202061424124631,
+          "RBF SVM": 0.5705335618152276,
+          "Extra trees": 0.5786729635985749,
+          "Random forest": 0.5563963412985958
+        },
+        {
+          "Logistic regression": 0.5041887067579879,
+          "RBF SVM": 0.6041292636398866,
+          "Extra trees": 0.6169976760770987,
+          "Random forest": 0.5853770643120307
+        },
+        {
+          "Logistic regression": 0.4794020991602294,
+          "RBF SVM": 0.6156049783336502,
+          "Extra trees": 0.6124731139198766,
+          "Random forest": 0.5873107687252591
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6201744507914936,
+        "RBF SVM": 0.7626809358357047,
+        "Extra trees": 0.756675208338887,
+        "Random forest": 0.7258537727347003
+      },
+      "test_positives": 182
+    },
+    {
+      "seed": 30032,
+      "first": "RBF SVM",
+      "repeated": "Extra trees",
+      "winners": [
+        "RBF SVM",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees",
+        "Extra trees"
+      ],
+      "cv": [
+        {
+          "Logistic regression": 0.7340057036683353,
+          "RBF SVM": 0.8066347476437713,
+          "Extra trees": 0.7882424253759726,
+          "Random forest": 0.7845452890159376
+        },
+        {
+          "Logistic regression": 0.7217543074642992,
+          "RBF SVM": 0.7690753190984907,
+          "Extra trees": 0.7913899438855845,
+          "Random forest": 0.7643738450214052
+        },
+        {
+          "Logistic regression": 0.7247044760115308,
+          "RBF SVM": 0.7668311893566889,
+          "Extra trees": 0.782682420525501,
+          "Random forest": 0.7452386239493686
+        },
+        {
+          "Logistic regression": 0.7228355450431545,
+          "RBF SVM": 0.7803414087275566,
+          "Extra trees": 0.7996553200395674,
+          "Random forest": 0.7602159972155927
+        },
+        {
+          "Logistic regression": 0.7087934688534397,
+          "RBF SVM": 0.7582886824446303,
+          "Extra trees": 0.7768137253845225,
+          "Random forest": 0.7667262059314727
+        }
+      ],
+      "held_out": {
+        "Logistic regression": 0.6448507742836795,
+        "RBF SVM": 0.7280981303073356,
+        "Extra trees": 0.8027829726844529,
+        "Random forest": 0.761107869130619
+      },
+      "test_positives": 174
+    }
+  ]
+}
